@@ -1,4 +1,4 @@
-For logging and error-reporting we are using DataDog and Sentry. These tools are integrated with slack channels-
+For logging and error-reporting we are using DataDog, Prometheus and Sentry. These tools are integrated with slack channels-
 1. #sentry-django
 2. #sentry-django-testing
 3. #sentry-vue
